@@ -1,4 +1,5 @@
 import pygame
+from constants import LINE_WIDTH, PLAYER_RADIUS, PLAYER_TURN_SPEED, PLAYER_SPEED
 
 
 # Base class for game objects
