@@ -11,3 +11,4 @@ wheels/
 
 # logging functions
 game_state.jsonl
+game_events.jsonl
